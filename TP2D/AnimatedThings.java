@@ -6,3 +6,5 @@ public class AnimatedThings extends SolidThings {
     super(height, width, x, y);
     }
 }
+
+//abvnuagbra
