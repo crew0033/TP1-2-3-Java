@@ -1,4 +1,4 @@
-package TP2D;
+package tp2;
 
 public class Test {
     public static void main(String[] args) {

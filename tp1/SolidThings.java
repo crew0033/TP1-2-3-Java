@@ -1,4 +1,4 @@
-package TP2D;
+package tp2;
 //cette classe modelise les éléments  qui ont une consistance (coffre, mur etc...)
 //Solithings récupere automatiquement les attributs de la classe Things, puis y ajoute sa propre HitBox
 //le principe de l'heritage c'est qu'une classe fille peut recuperer toout de la classe Mere et y ajoute de nouvelle chose.

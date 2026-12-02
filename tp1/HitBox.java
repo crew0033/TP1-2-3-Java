@@ -1,4 +1,4 @@
-package TP2D;
+package tp2;
 
 //la classe public est notre plan de fabrication ou il y aura les attributs(donnees) et les actions(les methodes)
 //public veut dire que c'est accessible de partout, toute les classes peuvent l'utiliser
@@ -21,6 +21,10 @@ public class HitBox{
 	public double getX(){return x;}	
 	public double getY() {return y;}
     public String getName() {return name;}
+	public void setPosition(double x, double y){
+		this.x = x;
+		this.y = y;
+	}
 	//c'est ce que on nous a donné dans l'enoncé, on verifie si un objet est par dessus un autre
 	public boolean intersect(HitBox anotherHitBox){
 		boolean xOverleap; //vrai ou faux
