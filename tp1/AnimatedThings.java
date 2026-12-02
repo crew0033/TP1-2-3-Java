@@ -1,4 +1,4 @@
-package tp2;
+package tp1;
 //Cette classe concerne les élements solides qui ont une animation (le feu...)
 //Mais on ne s'en sert pas tout de suite.
 public class AnimatedThings extends SolidThings {

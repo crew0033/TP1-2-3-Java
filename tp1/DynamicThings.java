@@ -1,4 +1,4 @@
-package tp2;
+package tp1;
 //Cette classe sert pour les élements qui se déplacent, ils héritent de la classe animatedthings et ils ont en plus une vitesse.
 import java.awt.Image;
 

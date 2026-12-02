@@ -1,4 +1,4 @@
-package tp2;
+package tp1;
 
 //la classe public est notre plan de fabrication ou il y aura les attributs(donnees) et les actions(les methodes)
 //public veut dire que c'est accessible de partout, toute les classes peuvent l'utiliser

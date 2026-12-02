@@ -1,4 +1,4 @@
-package tp2;
+package tp1;
 import java.util.ArrayList;
 
 public class Dungeon{

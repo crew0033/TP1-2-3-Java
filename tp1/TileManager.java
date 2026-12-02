@@ -1,4 +1,4 @@
-package tp2;
+package tp1;
 
 public class TileManager{
 	private final int height; //l'attribut recoit sa valeur une seule fois, puis ne peut plus jamais etre modifié
